@@ -1,0 +1,27 @@
+project:
+  type: website
+
+website:
+  title: "Ken Clemente"
+  navbar:
+    left:
+      - text: "Research"
+        href: index.qmd#research
+      - text: "Publications"
+        href: index.qmd#publications
+      - text: "Open data"
+        href: index.qmd#data
+      - text: "Talks"
+        href: index.qmd#talks
+      - text: "Awards"
+        href: index.qmd#awards
+      - text: "Education"
+        href: index.qmd#education
+      - text: "Skills"
+        href: index.qmd#skills
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false

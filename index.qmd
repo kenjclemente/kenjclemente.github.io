@@ -1,0 +1,93 @@
+---
+pagetitle: "Ken Joseph E. Clemente | Marine Ecologist"
+---
+
+::: {.banner}
+::: {.intro}
+[Ken Joseph E. Clemente]{.name}
+
+Marine and estuarine ecologist, PhD\
+University of Santo Tomas, Manila
+
+[Email](mailto:kenjoseph.clemente@gmail.com) · [ORCID](https://orcid.org/0000-0003-1916-4032) · [GitHub](https://github.com/kenjclemente)
+:::
+
+![](photo.jpg){fig-alt="Ken Joseph E. Clemente"}
+:::
+
+## Research
+
+### Who builds the habitat
+
+Cockles, seaweeds and seagrasses can stack on one another and make room for many more species. I study these facilitation cascades in estuaries along environmental gradients.
+
+### Seagrass and marine heatwaves
+
+I use satellite and drone imagery, with machine learning, to track how seagrass seascapes change and recover.
+
+### Patterns across the world
+
+I use meta-analysis to ask when foundation species help or harm each other, and how temperature changes the answer.
+
+## Publications
+
+**2025** · [Co-occurring foundation species increase habitat heterogeneity across estuarine intertidal environments on the South Island of New Zealand](https://doi.org/10.1016/j.marenvres.2025.107150)\
+Clemente & Thomsen · *Marine Environmental Research*
+
+**2025** · [Ranking ecological contingencies from high-order factorial data demonstrate tidy control of biodiversity from facilitation cascades in estuaries on the South Island of New Zealand](https://doi.org/10.1111/ecog.07488)\
+Clemente & Thomsen · *Ecography: e07488*
+
+**2024** · [Facilitation cascades across space: Monitoring estuarine foundation species from satellites to the microscope](https://doi.org/10.1002/ecs2.4834)\
+Clemente & Thomsen · *Ecosphere 15(4): e4834*
+
+**2023** · [The vulnerability and resilience of seagrass ecosystems to marine heatwaves in New Zealand: a remote sensing analysis of seascape metrics using PlanetScope imagery](https://doi.org/10.1002/rse2.343)\
+Clemente, Thomsen & Zimmerman · *Remote Sensing in Ecology and Conservation 9(6): 803–819*
+
+**2023** · [High temperature frequently increases facilitation between aquatic foundation species: A global meta-analysis of interaction experiments between angiosperms, seaweeds and bivalves](https://doi.org/10.1111/1365-2745.14101)\
+Clemente & Thomsen · *Journal of Ecology 111(6): 1340–1361*
+
+**2022** · [Marine benthic algae of the Eastern Samar islands of Homonhon, Sulu-an, and Manicani, Philippines](https://doi.org/10.56899/151.S1.15)\
+Pascual, Clemente, Angeles, Evangelista & Liao · *Philippine Journal of Science 151(S1): 223–236*
+
+## Open data {#data}
+
+**2025** · **Ranking ecological contingencies from high-order factorial data**\
+Data and code to reproduce the analyses and figures on facilitation cascades in South Island estuaries.\
+[Data on Dryad](https://doi.org/10.5061/dryad.v9s4mw746) · [Paper](https://doi.org/10.1111/ecog.07488)
+
+**2024** · **Facilitation cascades across space: from satellites to the microscope**\
+Data on where a cockle and a green seaweed co-occur, and the invertebrates living with them.\
+[Data on Dryad](https://doi.org/10.5061/dryad.dr7sqvb5t) · [Paper](https://doi.org/10.1002/ecs2.4834)
+
+**2023** · **Temperature and facilitation between aquatic foundation species**\
+Global meta-analysis dataset of manipulative interaction experiments from 148 papers.\
+[Data on Dryad](https://doi.org/10.5061/dryad.zs7h44jf3) · [Paper](https://doi.org/10.1111/1365-2745.14101)
+
+## Talks
+
+- **2025** · Co-occurrences of estuarine foundation species enhance habitat heterogeneity and biodiversity across environmental stress gradients. 13th International Phycological Congress, Bohol, Philippines.
+- **2023** · Estuarine seagrass seascapes across New Zealand are dynamic and relatively resilient to marine heatwaves. Society of Wetland Scientists Annual Meeting, Spokane, USA; Annual Biology Conference, University of Canterbury.
+- **2022** · High temperature frequently increases facilitation between aquatic foundation species. Annual Biology Conference, University of Canterbury.
+
+## Awards
+
+- Ceferino Gonzales Award for Indexed Publications, University of Santo Tomas (2024, 2025)
+- Best Overall Publication Achievement by a Postgraduate Student, School of Biological Sciences, University of Canterbury (2023)
+- UC Research Student Publication Prize, University of Canterbury (June and October 2023)
+- Global Change Ecology Travel Award, Society of Wetland Scientists (2023)
+- SBS Student Travel Award, University of Canterbury (2023)
+- Academic Excellence Award, DOST Science Education Institute (2016)
+
+## Education
+
+- **PhD in Marine Ecology**, University of Canterbury, New Zealand (2021–2025)
+- **MSc in Biological Sciences**, cum laude, University of Santo Tomas (2013–2016)
+- **BSc in Biology for Teachers**, cum laude, Philippine Normal University (2009–2013)
+
+## Skills
+
+- **Ecology:** field and manipulative experiments, meta-analysis, community ecology, macroinvertebrate identification, sediment analysis
+- **Remote sensing and GIS:** satellite, drone and ground imagery; ArcGIS, QGIS, Pix4D, Google Earth Engine; machine learning classification of vegetation
+- **Programming:** R, Python
+- **Certifications:** PADI Open Water Diver, drone operations (RPAS), DNA barcoding
+
